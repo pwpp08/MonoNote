@@ -1,0 +1,7 @@
+﻿<resources>
+    <style name="Theme.MonoNote" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@color/zinc_950</item>
+        <item name="android:navigationBarColor">@color/zinc_950</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

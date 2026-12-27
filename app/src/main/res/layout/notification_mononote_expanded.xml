@@ -1,0 +1,141 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="16dp"
+    android:paddingTop="14dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="14dp"
+    android:background="@drawable/notification_bg_rounded">
+
+    <TextView
+        android:id="@+id/tv_expanded_task_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#F4F4F5"
+        android:textSize="14sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:paddingVertical="1.5dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv_expanded_task_2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#F4F4F5"
+        android:textSize="14sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:paddingVertical="1.5dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv_expanded_task_3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#F4F4F5"
+        android:textSize="14sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:paddingVertical="1.5dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv_expanded_task_4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#F4F4F5"
+        android:textSize="14sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:paddingVertical="1.5dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv_expanded_task_5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#F4F4F5"
+        android:textSize="14sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:paddingVertical="1.5dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv_expanded_task_6"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#F4F4F5"
+        android:textSize="14sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:paddingVertical="1.5dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv_expanded_task_7"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#F4F4F5"
+        android:textSize="14sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:paddingVertical="1.5dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv_expanded_task_8"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#F4F4F5"
+        android:textSize="14sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:paddingVertical="1.5dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv_expanded_task_9"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#F4F4F5"
+        android:textSize="14sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:paddingVertical="1.5dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv_expanded_task_10"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#F4F4F5"
+        android:textSize="14sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:paddingVertical="1.5dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv_expanded_more"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#A1A1AA"
+        android:textSize="12sp"
+        android:paddingTop="3dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv_expanded_empty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="All tasks completed"
+        android:textColor="#71717A"
+        android:textSize="13sp"
+        android:fontFamily="sans-serif-medium"
+        android:visibility="gone" />
+
+</LinearLayout>

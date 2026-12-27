@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MonoNote</string>
+    <string name="notification_channel_name">MonoNote Persistent Tasks</string>
+    <string name="notification_channel_desc">Shows your active to-do list persistently on your lockscreen and notification shade</string>
+    <string name="reminder_channel_name">MonoNote Reminders</string>
+    <string name="reminder_channel_desc">Alerts for scheduled task reminders and deadlines</string>
+    <string name="accessibility_service_name">MonoNote Media &amp; Gesture Service</string>
+    <string name="accessibility_service_description">Enables screen-off volume button track skipping and power button double-tap camera shortcut on OnePlus OxygenOS.</string>
+</resources>
